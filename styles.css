@@ -1,0 +1,215 @@
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
+  }
+  .controls {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 1;
+  }
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 1rem 0;
+    background-color: black;
+    
+  }
+  .logo{
+    width:4rem;
+    height:4rem;
+    margin-left:-3rem;
+  }
+  .logo img{
+    width:100%;
+    height:100%;
+    object-fit: contain;
+  }
+  .nav-links{
+    display: flex;
+    gap: 2rem;
+    list-style:none;
+  }
+  .nav-links li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  }
+  .section-container{
+    min-height:100vh;
+    padding:2rm 7%;
+  }
+  .section-title{
+    font-size: 2.5rem;
+    text-align: center;
+    margin-top: 2rem;
+    font-weight: 200;
+    font-family: serif;
+  }
+  .section-subtitle{
+    font-size: 14px;
+    text-align: center;
+    display:block;
+  }
+  .box{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+  }
+  .box1{
+    height: 2rem;
+    flex:1 1 50%;
+    border:1px solid #000;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+  }
+  .box2{
+    height: 2rem;
+    flex: 1 1 50%;
+    border: 1px solid #000;
+    align-items:center;
+    justify-content: center;
+  }
+  .swiper{
+    height: 70wh;
+    width: 100%;
+    margin-top:1.5rem;
+  }
+  .car-interior{
+    padding: 2rem 7%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .car-interior-content{
+    flex: 1 1 50%;
+  }
+  .car-interior-image{
+    flex: 1 1 50%;
+  }
+  .car-interior-image img{
+    width: 100%;
+  }
+  .car-interior-content h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+  }
+  .car-interior-content p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.5;
+    font-size: 14px;
+  }
+  .display{
+    padding:2rem 5%;
+  }
+  .display img{
+    width: 100%;
+  }
+  .display h1, span{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 400;
+    margin-bottom: 1rm;
+  }
+  .trigger-btn{
+    height: 4rem;
+    width: 4rem;
+    border-radius: 5px;
+  }
+  .color-button{
+    margin-top:2rem;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .btn1{
+    background-color: #060606;
+  }
+  .btn2{
+    background-color: #373a43;
+  }
+  .btn3{
+    background-color: #184c7f;
+  }
+  .btn4{
+    background-color: #fcfdfc;
+    border:1px solid #43474a
+  }
+  .btn5{
+    background-color: #b8b9bc;
+  }
+  .btn6{
+    background-color: #43474a;
+  }
+  .btn7{
+    background-color: #831013;
+  }
+  .btn8{
+    background-color: #323234;
+  }
+  .btn9{
+    background-color: #575b5e;
+  }
+.footer-section{
+  background-color: #000;
+  height: 50vh;
+  color: #fff;
+  
+  padding: 2rem 7%;
+}
+.footer-list {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  gap: 2rem;
+  border-bottom: 2px solid #fff;
+  padding-bottom: 2rem;
+}
+.footer-item{
+  flex: 1 1 50%;
+}
+.footer-list h2{
+  align-self: flex-start;
+  font-family:'Times New Roman', Times, serif;
+  font-weight: 400;
+}
+.footer-item ul{
+  list-style: none;
+}
+.footer-item ul li{
+  margin-bottom: 1rem;
+}
+.footer-item ul li a{
+  color: white;
+  text-decoration: none;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.footer-title{
+  
+  border-bottom: 2px solid #fff;
+  width: 100%;
+}
